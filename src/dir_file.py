@@ -15,7 +15,6 @@ dir.create_directory(directory_to_create)
 
 # カレントディレクトリの変更
 # Change Current Directory
-# os.chdir("testDir")
 dir.change_current_directory("testDir")
 
 # ディレクトリ名を変更する
@@ -26,7 +25,6 @@ dir.remove_directory(directory_to_create)
 # カレントディレクトリを元に戻します
 dir.change_current_directory("..")
 
-# courrent_directory = os.getcwd()
 courrent_directory = dir.get_current_directory()
 print("courrent_directory: " + courrent_directory)
 
