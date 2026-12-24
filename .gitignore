@@ -5,3 +5,12 @@
 /src/module/__pycache__/direcotry_module.cpython-314.pyc
 /tests/__pycache__/__init__.cpython-314.pyc
 /tests/__pycache__/test_calculator.cpython-314-pytest-9.2.0.pyc
+/src/examples/__pycache__/example_module_test.cpython-314-pytest-9.2.0.pyc
+/src/module/__pycache__/currency.cpython-314.pyc
+/src/module/__pycache__/directory.cpython-314.pyc
+/src/module/__pycache__/date.cpython-314.pyc
+/src/module/__pycache__/is_function.cpython-314.pyc
+/src/module/is_function/__pycache__/is_int.cpython-314.pyc
+/tests/__pycache__/test_currency.cpython-314-pytest-9.2.0.pyc
+/tests/__pycache__/test_date.cpython-314-pytest-9.2.0.pyc
+/tests/__pycache__/test_directory.cpython-314-pytest-9.2.0.pyc
