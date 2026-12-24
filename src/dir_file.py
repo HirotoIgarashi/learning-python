@@ -1,4 +1,4 @@
-from module import direcotry_module as dir
+from module import directory as dir
 
 # カレントディレクトリパスを取得する
 # Print Current Working Directory
